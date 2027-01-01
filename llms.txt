@@ -4,23 +4,25 @@
 
 ## Pages
 
-- [Resume as text](/resume.txt)
-- [About](/about/)
-- [L-Agent](/l-agent/)
+- [Resume as text](https://leoaslan95.github.io/resume.txt)
+- [Resume](https://leoaslan95.github.io/resume/)
+- [About](https://leoaslan95.github.io/about/)
+- [Playground](https://leoaslan95.github.io/playground/)
+- [L-Agent](https://leoaslan95.github.io/l-agent/)
 
 ## Work
 
-- [L-Agent](/work/lagent/): A design system for AI agent products
-- [Reviews.io onboarding](/work/welcome/): Setup where the agent does the first draft Design draft, not shipped.
-- [Boost shopping agent](/work/counter/): One question, seen by shopper, agent and merchant Design draft, not shipped.
-- [Components agents can read](/work/tongue/): Design system files written for AI agents Design draft, not shipped.
-- [Claude inside Figma](/work/plugin/): Ask Claude without leaving the canvas Design draft, not shipped.
-- [Leo DS](/work/leods/): A design system an agent can build with Design draft, not shipped.
-- [Mosswell Supply](/work/moss/): Lineup product page for a clothing store Concept project.
-- [Quaylo](/work/quay/): Port operations dashboard Concept project.
-- [Kova](/work/kova/): Ad spend dashboard Concept project.
-- [Ortu](/work/ortu/): Architecture festival identity Concept project.
-- [Auren](/work/auren/): Light control for the home Concept project.
-- [Marlo](/work/marlo/): Aquarium website Concept project.
-- [Ovelo](/work/ovelo/): Insurance claims workspace Concept project.
-- [Nerio](/work/nerio/): Electric car display Concept project.
+- [L-Agent](https://leoaslan95.github.io/work/lagent/): A design system for AI agent products.
+- [Reviews.io onboarding](https://leoaslan95.github.io/work/welcome/): Setup where the agent does the first draft. Design draft, not shipped.
+- [Boost shopping agent](https://leoaslan95.github.io/work/counter/): One question, seen by shopper, agent and merchant. Design draft, not shipped.
+- [Components agents can read](https://leoaslan95.github.io/work/tongue/): Design system files written for AI agents. Design draft, not shipped.
+- [Claude inside Figma](https://leoaslan95.github.io/work/plugin/): Ask Claude without leaving the canvas. Design draft, not shipped.
+- [Leo DS](https://leoaslan95.github.io/work/leods/): A design system an agent can build with. Design draft, not shipped.
+- [Mosswell Supply](https://leoaslan95.github.io/work/moss/): Lineup product page for a clothing store. Concept project.
+- [Quaylo](https://leoaslan95.github.io/work/quay/): Port operations dashboard. Concept project.
+- [Kova](https://leoaslan95.github.io/work/kova/): Ad spend dashboard. Concept project.
+- [Ortu](https://leoaslan95.github.io/work/ortu/): Architecture festival identity. Concept project.
+- [Auren](https://leoaslan95.github.io/work/auren/): Light control for the home. Concept project.
+- [Marlo](https://leoaslan95.github.io/work/marlo/): Aquarium website. Concept project.
+- [Ovelo](https://leoaslan95.github.io/work/ovelo/): Insurance claims workspace. Concept project.
+- [Nerio](https://leoaslan95.github.io/work/nerio/): Electric car display. Concept project.
