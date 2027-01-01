@@ -1,0 +1,26 @@
+# Leo Aslan
+
+> I am a design engineer focused on Agentic Experience (AX): people and AI agents getting work done in the same product. I take an idea from requirement to prototype to shipped MVP, with agents at every step. Since 2019 my main work has been Boost, an AI search and discovery app for Shopify. I redesigned it, built and led its design team, and now I design full time again.
+
+## Pages
+
+- [Resume as text](/resume.txt)
+- [About](/about/)
+- [L-Agent](/l-agent/)
+
+## Work
+
+- [L-Agent](/work/lagent/): A design system for AI agent products
+- [Reviews.io onboarding](/work/welcome/): Setup where the agent does the first draft Design draft, not shipped.
+- [Boost shopping agent](/work/counter/): One question, seen by shopper, agent and merchant Design draft, not shipped.
+- [Components agents can read](/work/tongue/): Design system files written for AI agents Design draft, not shipped.
+- [Claude inside Figma](/work/plugin/): Ask Claude without leaving the canvas Design draft, not shipped.
+- [Leo DS](/work/leods/): A design system an agent can build with Design draft, not shipped.
+- [Mosswell Supply](/work/moss/): Lineup product page for a clothing store Concept project.
+- [Quaylo](/work/quay/): Port operations dashboard Concept project.
+- [Kova](/work/kova/): Ad spend dashboard Concept project.
+- [Ortu](/work/ortu/): Architecture festival identity Concept project.
+- [Auren](/work/auren/): Light control for the home Concept project.
+- [Marlo](/work/marlo/): Aquarium website Concept project.
+- [Ovelo](/work/ovelo/): Insurance claims workspace Concept project.
+- [Nerio](/work/nerio/): Electric car display Concept project.

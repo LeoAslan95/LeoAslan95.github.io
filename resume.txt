@@ -1,0 +1,40 @@
+Leo Aslan
+Senior Product Designer
+Ho Chi Minh City, working remotely
+trung3105@gmail.com
+https://www.linkedin.com/in/leoaslan0409/
+https://dribbble.com/leoaslan0409
+https://www.behance.net/leoaslan0409
+
+SUMMARY
+I am a design engineer focused on Agentic Experience (AX): people and AI agents getting work done in the same product. I take an idea from requirement to prototype to shipped MVP, with agents at every step. Since 2019 my main work has been Boost, an AI search and discovery app for Shopify. I redesigned it, built and led its design team, and now I design full time again.
+
+EXPERIENCE
+Senior Product Designer, Clearer, full time, remote, 2026 to now
+- Design for Boost and other Clearer apps, from first idea to launch.
+- Design AI features with engineers and data scientists: semantic search, smarter ranking and finding products by conversation.
+
+Product Design Lead, Clearer, full time, remote, 2023 to 2026
+- Planned and designed 24 ecommerce apps with a design team spread around the world. The apps serve over 100,000 merchants.
+- Looked after Boost, Reviews.io, Influence.io, ViralSweep, Rich Returns, Address Validator, Conversion Bear and others.
+- Designed integrations that connect Boost with tools merchants already use, such as Klaviyo, Attentive and Gorgias.
+
+Product Design Lead, Boost Commerce, full time, Ho Chi Minh City, 2022 to 2023
+- Built the product design team: hired its members, set up the workflow, goals and KPIs, and managed the team to meet them.
+- Ran user research and set the design strategy as Boost grew from 5,000 to 14,000 paying customers.
+- Designed AI Recommendations with product and data teams.
+
+Product Designer, Boost Commerce, full time, Ho Chi Minh City, 2019 to 2022
+- Redesigned the whole UI and UX of the Boost Search & Filter app into version 2.0, with a team of 20.
+- Improved onboarding through merchant interviews, usability tests and behaviour data.
+
+Product Designer, VeriChains Lab, a blockchain security lab in Ho Chi Minh City, 2017 to 2019
+
+SKILLS
+Agentic Experience (AX), Working with AI agents, Idea to shipped MVP, AI search and discovery, Web and mobile apps, Dashboards and data heavy UI, Onboarding flows, User flows and edge cases, Design systems, User research, Prototype testing with users, Prototyping in HTML, CSS, JS, Accessibility (WCAG), Hiring and leading designers
+
+TOOLS
+Figma, FigJam, Figma MCP, Shopify Polaris, Claude Code, Jira, Confluence, HTML, CSS, JS
+
+EDUCATION
+Software Engineering, engineer’s degree, University of Information Technology, Ho Chi Minh City, 2013 to 2018
