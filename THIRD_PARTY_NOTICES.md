@@ -61,3 +61,7 @@ SOFTWARE.
 ## Fonts
 
 Geist, Geist Mono and Inter are installed from npm (`@fontsource-variable/*`) under the SIL Open Font License 1.1. The license text is inside each package and at https://openfontlicense.org.
+
+## Gabarito
+
+The font inside `studio/main-characters.html`. Copyright The Gabarito Project Authors, SIL Open Font License 1.1 (https://openfontlicense.org).

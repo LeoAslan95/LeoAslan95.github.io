@@ -9,6 +9,7 @@
 - [About](https://leoaslan95.github.io/about/)
 - [Playground](https://leoaslan95.github.io/playground/)
 - [L-Agent](https://leoaslan95.github.io/l-agent/)
+- [Main Characters Studio](https://leoaslan95.github.io/studio/)
 
 ## Work
 
