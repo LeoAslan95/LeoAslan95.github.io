@@ -65,3 +65,7 @@ Geist, Geist Mono and Inter are installed from npm (`@fontsource-variable/*`) un
 ## Gabarito
 
 The font inside `studio/main-characters.html`. Copyright The Gabarito Project Authors, SIL Open Font License 1.1 (https://openfontlicense.org).
+
+## Lexend
+
+The font for Vietnamese in `studio/`. Copyright 2018 The Lexend Project Authors (https://github.com/googlefonts/lexend), with Reserved Font Name "RevReading Lexend", SIL Open Font License 1.1 (https://openfontlicense.org).
